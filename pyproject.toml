@@ -1,0 +1,6 @@
+[project]
+name = "mcp-a2a-lab"
+version = "0.1.0"
+description = "跟着《MCP & A2A 前沿实战》跑协议，再落成自己的工具层"
+requires-python = ">=3.12"
+dependencies = ["mcp<2"]
